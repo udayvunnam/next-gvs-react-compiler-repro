@@ -1,0 +1,8 @@
+{
+  "name": "gvs-react-compiler-repro",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "scripts": { "build": "next build" },
+  "dependencies": { "next": "16.5.0", "react": "19.2.1", "react-dom": "19.2.1" },
+  "devDependencies": { "babel-plugin-react-compiler": "1.0.0" }
+}
